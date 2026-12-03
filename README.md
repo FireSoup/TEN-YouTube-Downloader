@@ -18,6 +18,13 @@
 
 ---
 
+## Demo
+
+<!-- Drag and drop demo-video/out/ten-yt-dl-demo.mp4 (6.18 MB) into the GitHub README editor or a draft Issue, then replace the line below with the generated https://github.com/user-attachments/assets/... URL -->
+https://github.com/user-attachments/assets/PASTE-VIDEO-ATTACHMENT-ID-HERE
+
+---
+
 ## Quick Start
 
 1. Click **Code → Download ZIP** and extract the folder (or clone it with `git clone https://github.com/FireSoup/TEN-YouTube-Downloader.git`).

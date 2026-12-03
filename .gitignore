@@ -7,6 +7,7 @@ lame.exe
 
 Downloads/
 output/
+demo-video/
 *.mp3
 *.mp4
 *.webm
