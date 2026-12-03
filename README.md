@@ -21,7 +21,8 @@
 ## Demo
 
 <!-- Drag and drop demo-video/out/ten-yt-dl-demo.mp4 (6.18 MB) into the GitHub README editor or a draft Issue, then replace the line below with the generated https://github.com/user-attachments/assets/... URL -->
-https://github.com/user-attachments/assets/PASTE-VIDEO-ATTACHMENT-ID-HERE
+[https://github.com/user-attachments/assets/PASTE-VIDEO-ATTACHMENT-ID-HERE](https://github.com/user-attachments/assets/f581bf44-e548-4321-a435-48431e9bb076
+)
 
 ---
 
